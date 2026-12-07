@@ -13,7 +13,6 @@ OS Attendance merupakan aplikasi berbasis web yang dibuat untuk membantu pencata
 - Laravel 12
 - MySQL
 - Bootstrap 5
-- Blade Template
 
 ## Fitur Aplikasi
 
