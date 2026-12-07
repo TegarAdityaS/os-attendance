@@ -61,7 +61,7 @@ OS Attendance merupakan aplikasi berbasis web yang dibuat untuk membantu pencata
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/TegarAditya/os-attendance.git
+   git clone https://github.com/TegarAdityaS/os-attendance.git
    ```
 
 2. Masuk ke folder project:
